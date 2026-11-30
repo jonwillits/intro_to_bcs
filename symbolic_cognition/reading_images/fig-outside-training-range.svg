@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="Cambria, Calibri, Arial, DejaVu Sans, sans-serif">
+<text x="360.0" y="22.0" font-size="14" fill="#b8460a" text-anchor="middle" font-weight="bold">Following a rule, and only fitting it</text>
+<rect x="283.2" y="52.0" width="145.6" height="190.0" fill="#fdeee2" stroke="none" stroke-width="0.0" rx="0"/>
+<text x="356.0" y="68.0" font-size="12" fill="#b8460a" text-anchor="middle" font-weight="normal">range of the training items</text>
+<line x1="96.0" y1="52.0" x2="96.0" y2="242.0" stroke="#5b6470" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="96.0" y1="242.0" x2="616.0" y2="242.0" stroke="#5b6470" stroke-width="1.2" stroke-linecap="round"/>
+<text x="356.0" y="264.0" font-size="13" fill="#1a1a1a" text-anchor="middle" font-weight="normal">items</text>
+<text x="76.0" y="147.0" font-size="13" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 76.0 147.0)">answers</text>
+<polyline points="96.0,232.5 106.4,229.1 116.8,225.7 127.2,222.2 137.6,218.8 148.0,215.4 158.4,212.0 168.8,208.6 179.2,205.1 189.6,201.7 200.0,198.3 210.4,194.9 220.8,191.5 231.2,188.0 241.6,184.6 252.0,181.2 262.4,177.8 272.8,174.4 283.2,170.9 293.6,167.5 304.0,164.1 314.4,160.7 324.8,157.3 335.2,153.8 345.6,150.4 356.0,147.0 366.4,143.6 376.8,140.2 387.2,136.7 397.6,133.3 408.0,129.9 418.4,126.5 428.8,123.1 439.2,119.6 449.6,116.2 460.0,112.8 470.4,109.4 480.8,106.0 491.2,102.5 501.6,99.1 512.0,95.7 522.4,92.3 532.8,88.9 543.2,85.4 553.6,82.0 564.0,78.6 574.4,75.2 584.8,71.8 595.2,68.3 605.6,64.9 616.0,61.5" fill="none" stroke="#1a1a1a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="96.0,183.8 106.4,183.7 116.8,183.5 127.2,183.3 137.6,183.0 148.0,182.7 158.4,182.3 168.8,181.9 179.2,181.3 189.6,180.7 200.0,180.0 210.4,179.1 220.8,178.2 231.2,177.0 241.6,175.7 252.0,174.1 262.4,172.4 272.8,170.4 283.2,168.2 293.6,165.7 304.0,163.0 314.4,160.1 324.8,157.0 335.2,153.8 345.6,150.4 356.0,147.0 366.4,143.6 376.8,140.2 387.2,137.0 397.6,133.9 408.0,131.0 418.4,128.3 428.8,125.8 439.2,123.6 449.6,121.6 460.0,119.9 470.4,118.3 480.8,117.0 491.2,115.8 501.6,114.9 512.0,114.0 522.4,113.3 532.8,112.7 543.2,112.1 553.6,111.7 564.0,111.3 574.4,111.0 584.8,110.7 595.2,110.5 605.6,110.3 616.0,110.2" fill="none" stroke="#FF5F05" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="558.0" y="74.6" font-size="13" fill="#1a1a1a" text-anchor="end" font-weight="normal">follows the rule</text>
+<text x="564.0" y="133.3" font-size="13" fill="#b8460a" text-anchor="middle" font-weight="normal">fits the rule</text>
+<text x="360.0" y="292.0" font-size="12" fill="#5b6470" text-anchor="middle" font-weight="normal" font-style="italic">schematic; the values are not measured</text>
+</svg>

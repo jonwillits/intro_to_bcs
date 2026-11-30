@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" font-family="Cambria, Calibri, Arial, DejaVu Sans, sans-serif">
+<text x="360.0" y="22.0" font-size="14" fill="#13294B" text-anchor="middle" font-weight="bold">The selection task</text>
+<text x="360.0" y="52.0" font-size="14" fill="#1a1a1a" text-anchor="middle" font-weight="normal">Rule: if a card has a D on one side, it has a 3 on its other side.</text>
+<rect x="120.0" y="72.0" width="90.0" height="120.0" fill="#ffffff" stroke="#13294B" stroke-width="4.0" rx="8"/>
+<text x="165.0" y="150.0" font-size="52" fill="#1a1a1a" text-anchor="middle" font-weight="bold">D</text>
+<rect x="250.0" y="72.0" width="90.0" height="120.0" fill="#ffffff" stroke="#5b6470" stroke-width="1.4" rx="8"/>
+<text x="295.0" y="150.0" font-size="52" fill="#1a1a1a" text-anchor="middle" font-weight="bold">B</text>
+<rect x="380.0" y="72.0" width="90.0" height="120.0" fill="#ffffff" stroke="#5b6470" stroke-width="1.4" rx="8"/>
+<text x="425.0" y="150.0" font-size="52" fill="#1a1a1a" text-anchor="middle" font-weight="bold">3</text>
+<rect x="510.0" y="72.0" width="90.0" height="120.0" fill="#ffffff" stroke="#13294B" stroke-width="4.0" rx="8"/>
+<text x="555.0" y="150.0" font-size="52" fill="#1a1a1a" text-anchor="middle" font-weight="bold">7</text>
+<text x="360.0" y="216.0" font-size="12" fill="#5b6470" text-anchor="middle" font-weight="normal" font-style="italic">thick outline: the two cards that could break the rule</text>
+<text x="360.0" y="242.0" font-size="12" fill="#5b6470" text-anchor="middle" font-weight="normal" font-style="italic">drawn for this chapter, after Wason (1968)</text>
+</svg>

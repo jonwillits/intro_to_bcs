@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312" width="720" height="312" font-family="Cambria, Calibri, Arial, DejaVu Sans, sans-serif">
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#5b6470" stroke-width="2"/></pattern></defs>
+<text x="360.0" y="22.0" font-size="14" fill="#6B7280" text-anchor="middle" font-weight="bold">Picking the odd shape out</text>
+<text x="28.0" y="88.0" font-size="14" fill="#6B7280" text-anchor="start" font-weight="bold">regular</text>
+<text x="28.0" y="106.0" font-size="12" fill="#5b6470" text-anchor="start" font-weight="normal">easier for people</text>
+<polygon points="142.4,72.7 187.3,66.4 193.6,111.3 148.7,117.6" fill="#eef0f2" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="216.5,68.1 255.9,76.5 247.5,115.9 208.1,107.5" fill="#eef0f2" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="269.5,76.1 311.9,65.5 322.5,107.9 280.1,118.5" fill="#eef0f2" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="342.4,71.1 380.9,74.4 377.6,112.9 339.1,109.6" fill="#eef0f2" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="410.5,65.5 450.5,78.5 432.4,111.5 397.5,105.5" fill="#eef0f2" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="464.2,70.5 509.5,68.2 511.8,113.5 466.5,115.8" fill="#eef0f2" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="424.0" y="136.0" font-size="12" fill="#5b6470" text-anchor="middle" font-weight="normal">odd one</text>
+<text x="28.0" y="184.0" font-size="14" fill="#6B7280" text-anchor="start" font-weight="bold">irregular</text>
+<text x="28.0" y="202.0" font-size="12" fill="#5b6470" text-anchor="start" font-weight="normal">harder for people</text>
+<polygon points="141.1,175.4 186.1,161.5 187.0,207.1 152.1,206.6" fill="#eef0f2" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="213.4,169.3 255.2,171.3 242.1,209.8 213.0,198.7" fill="#eef0f2" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="269.0,178.7 310.6,160.8 316.2,204.4 282.6,207.4" fill="#eef0f2" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="340.1,172.4 380.1,169.4 372.1,207.5 343.2,200.4" fill="#eef0f2" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="406.8,166.6 449.8,173.3 427.0,204.7 403.2,197.0" fill="#eef0f2" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="462.3,173.1 508.3,163.1 505.3,208.7 470.5,205.1" fill="#eef0f2" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="424.0" y="232.0" font-size="12" fill="#5b6470" text-anchor="middle" font-weight="normal">odd one</text>
+<line x1="550.0" y1="50.0" x2="550.0" y2="226.0" stroke="#5b6470" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="550.0" y1="226.0" x2="706.0" y2="226.0" stroke="#5b6470" stroke-width="1.2" stroke-linecap="round"/>
+<text x="540.0" y="138.0" font-size="12" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 540.0 138.0)">errors</text>
+<rect x="560.0" y="194.3" width="18.0" height="31.7" fill="#6B7280" stroke="#1a1a1a" stroke-width="1.0" rx="0"/>
+<rect x="578.0" y="129.2" width="18.0" height="96.8" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1.0" rx="0"/>
+<text x="578.0" y="244.0" font-size="12" fill="#1a1a1a" text-anchor="middle" font-weight="normal">adults</text>
+<rect x="610.0" y="155.6" width="18.0" height="70.4" fill="#6B7280" stroke="#1a1a1a" stroke-width="1.0" rx="0"/>
+<rect x="628.0" y="94.0" width="18.0" height="132.0" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1.0" rx="0"/>
+<text x="628.0" y="244.0" font-size="12" fill="#1a1a1a" text-anchor="middle" font-weight="normal">children</text>
+<rect x="660.0" y="102.8" width="18.0" height="123.2" fill="#6B7280" stroke="#1a1a1a" stroke-width="1.0" rx="0"/>
+<rect x="678.0" y="102.8" width="18.0" height="123.2" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1.0" rx="0"/>
+<text x="678.0" y="244.0" font-size="12" fill="#1a1a1a" text-anchor="middle" font-weight="normal">baboons</text>
+<rect x="546.0" y="261.0" width="14.0" height="12.0" fill="#6B7280" stroke="#1a1a1a" stroke-width="1.2" rx="1"/>
+<text x="566.0" y="271.0" font-size="12" fill="#5b6470" text-anchor="start" font-weight="normal">regular</text>
+<rect x="624.0" y="261.0" width="14.0" height="12.0" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1.2" rx="1"/>
+<text x="644.0" y="271.0" font-size="12" fill="#5b6470" text-anchor="start" font-weight="normal">irregular</text>
+<text x="360.0" y="304.0" font-size="12" fill="#5b6470" text-anchor="middle" font-weight="normal" font-style="italic">schematic, after Sablé-Meyer et al. (2021); bar heights show the pattern, not values</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" width="720" height="270" font-family="Cambria, Calibri, Arial, DejaVu Sans, sans-serif">
+<text x="360.0" y="22.0" font-size="14" fill="#b8460a" text-anchor="middle" font-weight="bold">A network proposes, and a symbol system checks</text>
+<rect x="40.0" y="78.0" width="170.0" height="104.0" fill="#fdeee2" stroke="#FF5F05" stroke-width="1.8" rx="8"/>
+<text x="125.0" y="100.0" font-size="14" fill="#b8460a" text-anchor="middle" font-weight="bold">network</text>
+<line x1="70.0" y1="126.0" x2="70.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="70.0" y1="126.0" x2="107.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="70.0" y1="126.0" x2="144.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="70.0" y1="126.0" x2="181.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="107.0" y1="126.0" x2="70.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="107.0" y1="126.0" x2="107.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="107.0" y1="126.0" x2="144.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="107.0" y1="126.0" x2="181.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="144.0" y1="126.0" x2="70.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="144.0" y1="126.0" x2="107.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="144.0" y1="126.0" x2="144.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="144.0" y1="126.0" x2="181.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="181.0" y1="126.0" x2="70.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="181.0" y1="126.0" x2="107.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="181.0" y1="126.0" x2="144.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="181.0" y1="126.0" x2="181.0" y2="162.0" stroke="#FF5F05" stroke-width="0.6" stroke-linecap="round"/>
+<circle cx="70.0" cy="126.0" r="5.0" fill="#ffffff" stroke="#FF5F05" stroke-width="1.3"/>
+<circle cx="70.0" cy="162.0" r="5.0" fill="#ffffff" stroke="#FF5F05" stroke-width="1.3"/>
+<circle cx="107.0" cy="126.0" r="5.0" fill="#ffffff" stroke="#FF5F05" stroke-width="1.3"/>
+<circle cx="107.0" cy="162.0" r="5.0" fill="#ffffff" stroke="#FF5F05" stroke-width="1.3"/>
+<circle cx="144.0" cy="126.0" r="5.0" fill="#ffffff" stroke="#FF5F05" stroke-width="1.3"/>
+<circle cx="144.0" cy="162.0" r="5.0" fill="#ffffff" stroke="#FF5F05" stroke-width="1.3"/>
+<circle cx="181.0" cy="126.0" r="5.0" fill="#ffffff" stroke="#FF5F05" stroke-width="1.3"/>
+<circle cx="181.0" cy="162.0" r="5.0" fill="#ffffff" stroke="#FF5F05" stroke-width="1.3"/>
+<rect x="330.0" y="78.0" width="170.0" height="104.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8" rx="8"/>
+<text x="415.0" y="100.0" font-size="14" fill="#1a1a1a" text-anchor="middle" font-weight="bold">checker</text>
+<text x="415.0" y="132.0" font-size="12" fill="#5b6470" text-anchor="middle" font-weight="normal">does the step follow</text>
+<text x="415.0" y="148.0" font-size="12" fill="#5b6470" text-anchor="middle" font-weight="normal">by the rules?</text>
+<line x1="210.0" y1="108.0" x2="320.0" y2="108.0" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="butt"/>
+<polygon points="328.0,108.0 320.0,112.5 320.0,103.5" fill="#1a1a1a"/>
+<text x="270.0" y="100.0" font-size="12" fill="#1a1a1a" text-anchor="middle" font-weight="normal">proposed step</text>
+<path d="M370.0,182.0 Q270.0,238.0 177.0,187.8" fill="none" stroke="#FF5F05" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polygon points="170.0,184.0 179.2,183.8 174.9,191.8" fill="#FF5F05"/>
+<text x="270.0" y="228.0" font-size="12" fill="#b8460a" text-anchor="middle" font-weight="normal">rejected: propose another</text>
+<line x1="500.0" y1="130.0" x2="558.0" y2="130.0" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="butt"/>
+<polygon points="566.0,130.0 558.0,134.5 558.0,125.5" fill="#1a1a1a"/>
+<text x="533.0" y="122.0" font-size="12" fill="#1a1a1a" text-anchor="middle" font-weight="normal">accepted</text>
+<rect x="578.0" y="86.0" width="104.0" height="26.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4" rx="3"/>
+<text x="630.0" y="104.0" font-size="12" fill="#1a1a1a" text-anchor="middle" font-weight="normal">step 1</text>
+<rect x="578.0" y="118.0" width="104.0" height="26.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4" rx="3"/>
+<text x="630.0" y="136.0" font-size="12" fill="#1a1a1a" text-anchor="middle" font-weight="normal">step 2</text>
+<rect x="578.0" y="150.0" width="104.0" height="26.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4" rx="3"/>
+<text x="630.0" y="168.0" font-size="12" fill="#1a1a1a" text-anchor="middle" font-weight="normal">step 3</text>
+<text x="630.0" y="200.0" font-size="14" fill="#1a1a1a" text-anchor="middle" font-weight="bold">result</text>
+<text x="630.0" y="218.0" font-size="12" fill="#5b6470" text-anchor="middle" font-weight="normal">checked steps only</text>
+<text x="360.0" y="262.0" font-size="12" fill="#5b6470" text-anchor="middle" font-weight="normal" font-style="italic">schematic</text>
+</svg>

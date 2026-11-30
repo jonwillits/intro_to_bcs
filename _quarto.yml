@@ -40,7 +40,7 @@ project:
   render:
     # <<< BUILD:render >>>
     - index.qmd
-    - language/language_reading.md
+    - symbolic_cognition/symbolic_cognition_reading.md
     # <<< /BUILD:render >>>
 
 website:
@@ -92,8 +92,8 @@ website:
 
       - section: "Social & Symbolic Minds"
         contents:
-          - text: "13 · Language"
-            href: language/language_reading.md
+          - text: "14 · Symbolic Cognition"
+            href: symbolic_cognition/symbolic_cognition_reading.md
       # <<< /BUILD:sidebar >>>
 
 # The site renders each reading to an HTML page only. The downloadable PDF is
